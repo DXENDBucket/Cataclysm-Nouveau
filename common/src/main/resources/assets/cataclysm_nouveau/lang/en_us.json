@@ -298,5 +298,6 @@
   "item.cataclysm_nouveau.glyph_void_scatter_arrow": "Void Scatter Arrow",
   "cataclysm_nouveau.glyph_name.glyph_void_scatter_arrow": "Void Scatter Arrow",
   "cataclysm_nouveau.glyph_desc.glyph_void_scatter_arrow": "Replaces the projectile with a void scatter arrow. Impact releases void shards which exclude the arrow's initial victim.",
-  "cataclysm_nouveau.augment.area_up": "Increases the starting area radius by one block, up to 16."
+  "cataclysm_nouveau.augment.area_up": "Increases the starting area radius by one block, up to 16.",
+  "ars_nouveau.school.necromancy": "Anima"
 }

@@ -1,0 +1,333 @@
+{
+  "glyph_amethyst_cluster": [
+    "E"
+  ],
+  "glyph_earthquake": [
+    "E"
+  ],
+  "glyph_fissure": [
+    "E"
+  ],
+  "glyph_shoulder_check": [
+    "E"
+  ],
+  "glyph_bone_fracture": [
+    "E"
+  ],
+  "glyph_ground_quake": [
+    "E"
+  ],
+  "glyph_remnant_stomp": [
+    "E"
+  ],
+  "glyph_remnant_triple_quake": [
+    "E"
+  ],
+  "glyph_remnant_charge": [
+    "E"
+  ],
+  "glyph_remnant_tail_sweep": [
+    "E"
+  ],
+  "glyph_aptrgangr_smash": [
+    "E"
+  ],
+  "glyph_lionfish_spike": [
+    "W"
+  ],
+  "glyph_wave": [
+    "W"
+  ],
+  "glyph_water_spear": [
+    "W"
+  ],
+  "glyph_bolt_strike": [
+    "A"
+  ],
+  "glyph_ceraunus": [
+    "A"
+  ],
+  "glyph_lightning_spear": [
+    "A"
+  ],
+  "glyph_storm_serpent": [
+    "A"
+  ],
+  "glyph_lightning_storm": [
+    "A"
+  ],
+  "glyph_lightning_field": [
+    "A"
+  ],
+  "glyph_storm_burst": [
+    "A"
+  ],
+  "glyph_spark": [
+    "A"
+  ],
+  "glyph_thunder_cloud": [
+    "A"
+  ],
+  "glyph_lightning_row": [
+    "A"
+  ],
+  "glyph_thunder_combo": [
+    "A"
+  ],
+  "glyph_anchor_spin": [
+    "W",
+    "A"
+  ],
+  "glyph_anchor_leap": [
+    "W",
+    "A"
+  ],
+  "glyph_water_walking": [
+    "W",
+    "B"
+  ],
+  "glyph_flame_jet": [
+    "F"
+  ],
+  "glyph_flare_bomb": [
+    "F"
+  ],
+  "glyph_flame_ring": [
+    "F"
+  ],
+  "glyph_ignis_fireball": [
+    "F"
+  ],
+  "glyph_ignis_blade_fireballs": [
+    "F"
+  ],
+  "glyph_ignis_air_smash": [
+    "F"
+  ],
+  "glyph_ignis_sword_combo": [
+    "F"
+  ],
+  "glyph_ignis_fireball_array": [
+    "F"
+  ],
+  "glyph_ignis_ultimate": [
+    "F"
+  ],
+  "glyph_ignis_flame_strike": [
+    "F"
+  ],
+  "glyph_berserker_cross_slash": [
+    "F"
+  ],
+  "glyph_berserker_sword_dance": [
+    "F"
+  ],
+  "glyph_berserker_spin": [
+    "F"
+  ],
+  "glyph_lava_bomb": [
+    "F",
+    "E"
+  ],
+  "glyph_ignis_earth_shudders": [
+    "F",
+    "E"
+  ],
+  "glyph_ignis_reinforced_smash": [
+    "F",
+    "E"
+  ],
+  "glyph_lava_absorption": [
+    "F",
+    "N"
+  ],
+  "glyph_ashen_breath": [
+    "F",
+    "N"
+  ],
+  "glyph_blazing_bone": [
+    "F",
+    "N"
+  ],
+  "glyph_bone_storm": [
+    "F",
+    "N"
+  ],
+  "glyph_monstrous": [
+    "B"
+  ],
+  "glyph_lava_walking": [
+    "F",
+    "B"
+  ],
+  "glyph_ignis_abyss_fireball": [
+    "F",
+    "M"
+  ],
+  "glyph_void_rune": [
+    "M"
+  ],
+  "glyph_laser_bolt": [
+    "M"
+  ],
+  "glyph_harbinger_charge": [
+    "M"
+  ],
+  "glyph_guardian_bullet": [
+    "M"
+  ],
+  "glyph_void_vortex": [
+    "M"
+  ],
+  "glyph_gravity_punch": [
+    "M"
+  ],
+  "glyph_guardian_uppercut": [
+    "M"
+  ],
+  "glyph_guardian_blink": [
+    "M"
+  ],
+  "glyph_guardian_air_strike": [
+    "M"
+  ],
+  "glyph_guardian_rocket_punch": [
+    "M"
+  ],
+  "glyph_abyss_orb": [
+    "M"
+  ],
+  "glyph_abyss_mine": [
+    "M"
+  ],
+  "glyph_abyss_blast": [
+    "M"
+  ],
+  "glyph_abyss_bombardment": [
+    "M"
+  ],
+  "glyph_dimensional_rift": [
+    "M"
+  ],
+  "glyph_abyss_minefield": [
+    "M"
+  ],
+  "glyph_abyss_bombardment_array": [
+    "M"
+  ],
+  "glyph_abyss_orb_array": [
+    "M"
+  ],
+  "glyph_abyss_triple_blast": [
+    "M"
+  ],
+  "glyph_void_howitzer": [
+    "M"
+  ],
+  "glyph_void_scatter_arrow": [
+    "M"
+  ],
+  "glyph_guardian_stomp": [
+    "E",
+    "M"
+  ],
+  "glyph_wither_missile": [
+    "N"
+  ],
+  "glyph_homing_missile": [
+    "N"
+  ],
+  "glyph_wither_howitzer": [
+    "N"
+  ],
+  "glyph_death_laser": [
+    "N"
+  ],
+  "glyph_howitzer_volley": [
+    "N"
+  ],
+  "glyph_missile_salvo": [
+    "N"
+  ],
+  "glyph_wither_smoke": [
+    "N"
+  ],
+  "glyph_cursed_rage": [
+    "N"
+  ],
+  "glyph_soul_burst": [
+    "N"
+  ],
+  "glyph_halberd_cleave": [
+    "N"
+  ],
+  "glyph_maledictus_aerial_smash": [
+    "N"
+  ],
+  "glyph_maledictus_rush": [
+    "N"
+  ],
+  "glyph_maledictus_shockwave": [
+    "N"
+  ],
+  "glyph_maledictus_uppercut": [
+    "N"
+  ],
+  "glyph_maledictus_melee_combo": [
+    "N"
+  ],
+  "glyph_maledictus_spin_slashes": [
+    "N"
+  ],
+  "glyph_axe_blade": [
+    "N"
+  ],
+  "glyph_phantom_arrow": [
+    "C",
+    "N"
+  ],
+  "glyph_phantom_halberd": [
+    "C",
+    "N"
+  ],
+  "glyph_phantom_spiral": [
+    "C",
+    "N"
+  ],
+  "glyph_phantom_rings": [
+    "C",
+    "N"
+  ],
+  "glyph_phantom_aerial_volley": [
+    "C",
+    "N"
+  ],
+  "glyph_tidal_tentacle": [
+    "C",
+    "W"
+  ],
+  "glyph_sandstorm_ring": [
+    "E",
+    "A"
+  ],
+  "glyph_desert_stele": [
+    "C",
+    "E"
+  ],
+  "glyph_desert_stele_array": [
+    "C",
+    "E"
+  ],
+  "glyph_cursed_sandstorm": [
+    "E",
+    "N"
+  ],
+  "glyph_abyss_mark": [
+    "W",
+    "M"
+  ],
+  "glyph_priest_glare": [
+    "W",
+    "M"
+  ]
+}

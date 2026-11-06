@@ -21,6 +21,7 @@ public final class CataclysmEffectGlyph extends AbstractEffect implements Trigge
 
     public CataclysmEffectGlyph(Ability ability) {
         super(CarrierRegistry.id("cataclysm_nouveau:glyph_" + ability.id), ability.name);
+        dev.cataclysmnouveau.ArsSchoolAssignments.apply(this);
         this.ability = ability;
         if (ability == Ability.WITHER_SMOKE || ability == Ability.LIGHTNING_FIELD) {
             compatibleAugments.add(AugmentAOE.INSTANCE);

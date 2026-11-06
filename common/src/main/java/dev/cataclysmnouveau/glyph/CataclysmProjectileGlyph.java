@@ -8,7 +8,8 @@ import dev.cataclysmnouveau.casting.*;
 import java.util.List;
 public final class CataclysmProjectileGlyph extends AbstractAugment implements ProjectileForm {
     public final Ability ability;
-    public CataclysmProjectileGlyph(Ability ability) { super(CarrierRegistry.id("cataclysm_nouveau:glyph_"+ability.id),ability.name);this.ability=ability; }
+    public CataclysmProjectileGlyph(Ability ability) { super(CarrierRegistry.id("cataclysm_nouveau:glyph_"+ability.id),ability.name);
+        dev.cataclysmnouveau.ArsSchoolAssignments.apply(this);this.ability=ability; }
     public boolean replace(EntityProjectileSpell carrier,CarrierProfile profile) { return ProjectileCasting.replace(ability,carrier,profile); }
     public ResourceCharge initialCharge(SpellContext context,List<AbstractAugment> augments) { return Resources.quote(context,ability,augments); }
     public int getDefaultManaCost() { return 0; }
