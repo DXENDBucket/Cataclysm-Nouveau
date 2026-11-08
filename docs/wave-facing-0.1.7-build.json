@@ -1,0 +1,59 @@
+{
+  "version": "0.1.7",
+  "addon_baseline": "a9a47d5df57b99da24c050533c7335964165949e",
+  "core_sha": "eb4c80aeb504221d106baab5a90ae0e2a84d32b9",
+  "core_tracked_changes": false,
+  "native_cataclysm": {
+    "forge": "3.31",
+    "neoforge": "3.33"
+  },
+  "gametests": {
+    "forge_before": {
+      "passed": 1,
+      "failed": 2
+    },
+    "neoforge_before": {
+      "passed": 1,
+      "failed": 2
+    },
+    "forge_after": {
+      "passed": 3,
+      "failed": 0
+    },
+    "neoforge_after": {
+      "passed": 3,
+      "failed": 0
+    }
+  },
+  "forge_production_audit": {
+    "mixins": 111,
+    "method_selectors": 420,
+    "invoke_or_field_sites": 272,
+    "failures": []
+  },
+  "client_visual_tested": false,
+  "deployed": false,
+  "published": false,
+  "artifacts": [
+    {
+      "platform": "forge",
+      "file": "forge/cataclysm-nouveau-0.1.7-mc1.20.1-forge.jar",
+      "sha256": "9dc36153a2acee9485310d1b2f976849d218eaf40fdd5ac2f409504c3dc22bfd"
+    },
+    {
+      "platform": "forge",
+      "file": "forge/cataclysm-nouveau-0.1.7-sources.jar",
+      "sha256": "cf2b9d3129255d60cd3359a0dce2984be2710b4e0edf2f574d5c98ec76f0b2c8"
+    },
+    {
+      "platform": "neoforge",
+      "file": "neoforge/cataclysm-nouveau-0.1.7-mc1.21.1-neoforge.jar",
+      "sha256": "c5d803dbbdec0afd9d8f3c85bd350217cd56eee6777249331bf13b3de283317f"
+    },
+    {
+      "platform": "neoforge",
+      "file": "neoforge/cataclysm-nouveau-0.1.7-sources.jar",
+      "sha256": "2f130dfd0bee96abc44ca259c14de7f0dbebe5e1b7850fc252876c2c3447cbd6"
+    }
+  ]
+}

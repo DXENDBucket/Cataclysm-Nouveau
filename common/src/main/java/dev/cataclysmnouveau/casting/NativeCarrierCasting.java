@@ -68,7 +68,7 @@ public final class NativeCarrierCasting {
             state.confluxCataclysm$mode(trajectory==null?2:1);state.confluxCataclysm$carrier(carrier);state.confluxCataclysm$repeated(repeated);
             state.confluxCataclysm$impact(hit->{if(payload instanceof Wave_Entity && trajectory==null) nativeContact(session,hit);else impact(session,hit);});
             if(payload instanceof Wave_Entity wave) {
-                wave.setYRot((float)Math.toDegrees(Math.atan2(-direction.x,direction.z)));
+                faceWave(wave,direction,wave.getYRot(),true);
                 ((WaveControl)wave).confluxCataclysm$speed(speed);
             }
             if(trajectory!=null) return trajectory.start(session.world(),()->{},hit->impact(session,hit));
@@ -94,7 +94,7 @@ public final class NativeCarrierCasting {
                         if(!repeated) {anchorHit=true;state.confluxCataclysm$mode(2);anchor.setNoPhysics(true);}
                     } else {
                         var wave=(Wave_Entity)payload;
-                        wave.setYRot((float)Math.toDegrees(Math.atan2(-direction.x,direction.z)));
+                        faceWave(wave,direction,wave.getYRot(),false);
                         ((WaveControl)wave).confluxCataclysm$attack(1.5,-direction.x,-direction.z);
                     }
                     });
@@ -112,7 +112,11 @@ public final class NativeCarrierCasting {
             if(payload.isRemoved() || !session.world().hasChunkAt(payload.blockPosition())) return true;
             if(payload instanceof Player_Ceraunus_Entity && anchorHit) return false; // native return owns movement now
             if(trajectory!=null) {
+                float previousYaw=payload.getYRot();
                 boolean ended=trajectory.tick(session.world());
+                // ArsTrajectory uses ordinary projectile yaw. A native wave uses
+                // living-entity yaw for its model, spray and forward acceleration.
+                if(payload instanceof Wave_Entity wave)faceWave(wave,wave.getDeltaMovement(),previousYaw,false);
                 return payload instanceof Player_Ceraunus_Entity && anchorHit?payload.isRemoved():ended;
             }
             if(payload instanceof Wave_Entity wave && wave.horizontalCollision) {
@@ -121,6 +125,14 @@ public final class NativeCarrierCasting {
                 if(hit.getType()==HitResult.Type.BLOCK) nativeContact(session,hit);
             }
             return false;
+        }
+        private static void faceWave(Wave_Entity wave,Vec3 motion,float previousYaw,boolean initial) {
+            float yaw=motion.horizontalDistanceSqr()>1e-10
+                    ?(float)Math.toDegrees(Math.atan2(-motion.x,motion.z)):previousYaw;
+            wave.setYRot(yaw);
+            // Native rendering uses linear interpolation, so keep the previous
+            // angle equivalent but within half a turn when crossing -180/180.
+            wave.yRotO=initial?yaw:yaw-net.minecraft.util.Mth.wrapDegrees(yaw-wave.yRotO);
         }
         public void close(ExecutionSession<Entity> session,ExecutionSession.EndReason reason) {
             var state=(ManagedProjectile)payload;state.confluxCataclysm$impact(null);state.confluxCataclysm$carrier(null);

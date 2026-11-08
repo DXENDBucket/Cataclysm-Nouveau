@@ -1,5 +1,7 @@
 # Cataclysm & Nouveau
 
+0.1.7 修复特殊 Ars 轨迹下海浪朝向被通用弹体角度覆盖的问题：环绕／曲线运动后，海浪模型与粒子重新按原生海浪方向显示；纯竖直运动保留上一水平朝向，跨 ±180° 平滑转向。两版共用修复，不改变轨迹、接触伤害与扣费。详见 [海浪朝向修复](docs/wave-facing-0.1.7.md)。
+
 0.1.6 为魔符补齐 Ars 原生学派，按能力划分，少量支持双学派；不预设 Conflux 自定义流派。详见 [学派表与双版本边界](docs/ars-schools.md)。
 
 0.1.5 修正 Ars 执行者朝向：读取生物头部视角，避免友军转头时吐息、冲刺或持续光束仍沿身体方向执行。使用 Conflux 0.1.47 的共用视角方法；位置执行保留固定方向和入射方向优先级。本批仅构建，未部署或进行客户端验证。详见 [跨附属朝向核对](docs/executor-facing-audit.md)。
@@ -10,7 +12,7 @@
 
 0.1.2 adds AOE to Wither Smoke and Scylla Lightning Field. Each unit changes their starting radius by one block (base three, bounded from 0.5 to 16); native radius synchronization and shrink rates preserve their final footprint. Requires Conflux 0.1.32.
 
-当前开发版本：**0.1.4**，支持 Minecraft **1.20.1 Forge** 与 **1.21.1 NeoForge**，共用 102 种魔符和版本号。Forge 端对接灾变 3.31、Ars Nouveau 4.12.7；平台差异、构建和验证说明见 [forge/README.md](forge/README.md)。同时修正原生三维物品图标与深渊标记缺失贴图；外框偏暗的通用修复由 Ars Conflux 0.1.30 提供。
+当前开发版本：**0.1.7**，支持 Minecraft **1.20.1 Forge** 与 **1.21.1 NeoForge**，共用 102 种魔符和版本号。Forge 端对接灾变 3.31、Ars Nouveau 4.12.7；平台差异、构建和验证说明见 [forge/README.md](forge/README.md)。同时修正原生三维物品图标与深渊标记缺失贴图；外框偏暗的通用修复由 Ars Conflux 0.1.30 提供。
 
 将 L_Ender's Cataclysm 的能力接入 Ars Nouveau 编排，通过 Ars Conflux 共用弹射物兼容、施法上下文和触发资源结算。
 
